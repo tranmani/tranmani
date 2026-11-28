@@ -1,12 +1,5 @@
 ## Huy Tran
 
-AI engineer in the Amsterdam area (based in Almere). I build LLM products end to end: agentic RAG with citations, MCP tools, evals and tracing, plus the full-stack app and the infrastructure that runs them. Dutch work authorisation, no sponsorship needed.
-
-**Now**
-- AI Engineer at Studio WIP (Amsterdam): internal platform with a document-chat assistant that answers only from uploaded documents and live records, with inline citations. Next.js, TypeScript, Postgres + pgvector.
-- DevOps Engineer at In the Zone: Docker, CI/CD, self-hosted infrastructure.
-- Founder and engineer at The Next Beacon, my software studio: [Lorenly](https://lorenly.com) (multi-tenant booking SaaS with a public MCP server for AI assistants), [Perron](https://perron.thenextbeacon.com), [FamMedley](https://fammedley.com).
-
 **Stack**
 Python (FastAPI) · TypeScript (Next.js, React, React Native) · Go · PostgreSQL + pgvector · Redis · Docker · CI/CD · Cloudflare · Kubernetes · local LLMs (Ollama, whisper.cpp)
 
